@@ -72,6 +72,8 @@ int main()
 			cout << "你应该纳的税为：" << tax;
 		} while (pay != -1);
 		cout << endl<<"结束！";
+
+#加一行注释吧。
 		
 
 
