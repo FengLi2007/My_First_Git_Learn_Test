@@ -1,1 +1,1 @@
-这是我进入side1的第一个操作，编写README。
+这是一个README（解决CONFLICT后的）
