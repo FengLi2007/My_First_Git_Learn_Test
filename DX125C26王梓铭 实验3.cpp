@@ -1,7 +1,8 @@
 ﻿// ConsoleApplication1.cpp : 此文件包含 "main" 函数。程序执行将在此处开始并结束。
 //
-
+#修复BUG的V1，去掉了尾端的注释。
 #include <iostream>
+#include <stdlib.h>
 using namespace std;
 
 int main()
@@ -76,6 +77,7 @@ int main()
 #加一行注释吧。
 
 #这是V3才加的注释
+
 		
 
 
